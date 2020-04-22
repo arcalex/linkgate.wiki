@@ -74,3 +74,12 @@ Goal: To create a visual representation of the metadata headers in crawl logs
 Benefits: To be able to conduct change visualisation; to detect how settings evolved over time and whether a correlation exists with changes occurring in the Web; to visualise changes in temporal characteristics
 
 Actors: researcher, LinkGate
+
+7. Using LinkGate to create curated web archive views for classrooms, or different audiences
+
+Problem statement: To increase awareness of web archives as an historical, social, and cultural educational resource, national cultural heritage institutions that archive the Web include outreach to schools as part of their strategic initiatives. So far, this is tricky because of the unwieldy nature of large-scale web archives, and hence the difficulty of efficiently extracting needed information to render into a manageable visualisation that invites interpretation. 
+
+Goal: To efficiently extract thematic document collections from large-scale web archives to provide curated views into a web archive
+
+Benefits: To make web archives less daunting; to promote web archives to non-computer or data scientists as a valuable educational resource
+
