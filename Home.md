@@ -12,7 +12,8 @@ link-serv keeps graph data in a scalable data store and provides an API for upda
 
 LinkGate is an International Internet Preservation Consortium (IIPC) project for the year 2020. In this first phase, the goal is to develop core functionality as well as to compile an inventory of research use cases for future development. Development is by Bibliotheca Alexandrina (BA), while researcher outreach for the gathering of use cases is by the National Library of New Zealand (NLNZ).
 
-## Use Cases:
+## Use Cases
+
 1. Using LinkGate to track the promulgation of content through a web archive
 
 Problem statement: information overload and the rapidity of spread of rumors
