@@ -3,3 +3,4 @@ The focus of LinkGate is scalable web archive graph visualization. In this conte
 This page lists other efforts that deal with web archive visualization as graph or as other visualization types:
 
 * [TMVis](https://ws-dl.blogspot.com/2020/05/2020-05-21-visualizing-webpage-changes.html)
+* [graph_presenter](https://github.com/statsbiblioteket/graph_presenter) renders Gephi graphs to zoomable bitmaps and provides node-search and links-overlays (try clicking on a node). Demo at https://labs.statsbiblioteket.dk/linkgraph/c64/
