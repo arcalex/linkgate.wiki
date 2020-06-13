@@ -4,3 +4,4 @@ This page lists other efforts that deal with web archive visualization as graph 
 
 * [TMVis](https://ws-dl.blogspot.com/2020/05/2020-05-21-visualizing-webpage-changes.html)
 * [graph_presenter](https://github.com/statsbiblioteket/graph_presenter) renders Gephi graphs to zoomable bitmaps and provides node-search and links-overlays (try clicking on a node), demo at https://labs.statsbiblioteket.dk/linkgraph/c64/
+* [ArcLink](https://dl.acm.org/doi/10.1145/2467696.2467751)
