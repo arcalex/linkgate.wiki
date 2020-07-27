@@ -1,4 +1,4 @@
-# Research use cases for web archive research
+# Research use cases for web archive visualization
 
 This is an inventory of use cases for the development of LinkGate, a scalable web archive visualization environment geared towards web archive research.
 
