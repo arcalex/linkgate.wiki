@@ -32,7 +32,7 @@ Problem statement: Identifying groups and clusters of similar sites, and tagging
 
 Goal: To split outlinks into categories by domain, or other attributes such as geography
 
-Benefits: Actions resulting from that tagging... To be more easily able to sort and categories pieces of data according to specific attributes such as geographic location, domain type, etc. To enable robust interpretation of data by being able to detect trends and patterns, thereby facilitating the creation of knowledge.  
+Benefits: Actions resulting from that tagging... To be more easily able to sort and categorise pieces of data according to specific attributes such as geographic location, domain type, etc. To enable robust interpretation of data by being able to detect trends and patterns, thereby facilitating the creation of knowledge.  
 
 Actors: researcher, LinkGate
 
